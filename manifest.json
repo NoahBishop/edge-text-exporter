@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Page Text Exporter",
+  "version": "1.0.0",
+  "description": "Export the rendered plain text from the current page.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "action": {
+    "default_title": "Page Text Exporter",
+    "default_popup": "popup.html"
+  }
+}
